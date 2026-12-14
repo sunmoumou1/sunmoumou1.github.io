@@ -1,3 +1,16 @@
+@unpublished{sunAutomaticAdjoints2026,
+  author = {Sun, Sencan and Guo, Hongkai and Dong, Wenhao and Lin, Yanluan},
+  title = {Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation},
+  year = {2026},
+  month = {December},
+  note = {arXiv:2612.18269},
+  archiveprefix = {arXiv},
+  eprint = {2612.18269},
+  primaryclass = {physics.ao-ph},
+  url = {https://arxiv.org/abs/2612.18269},
+  abstract = {Forecasting and state estimation are two halves of one problem: a model that predicts the future should also be able to infer its state from observations. Four-dimensional variational data assimilation (4D-Var), the backbone of leading operational forecasting systems, embodies this ideal, but depends on a hand-coded adjoint model that must be re-derived whenever the model dynamics and physics representation change. Here we present PlaSTiC, a physics-based general circulation model in PyTorch that is differentiable end to end: a spectral dynamical core coupled to surface-flux, turbulence, radiation, convection, land and ocean components, with its adjoint generated automatically by reverse-mode differentiation rather than derived by hand. In a six-month global observing-system simulation experiment, PlaSTiC 4D-Var outperformed two widely used methods, 4D-LETKF and 3D-FGAT, reducing analysis RMSE by 9.1-15.2% and 2.9-55.1% for key atmospheric variables, respectively. It also reconstructed diverse high-impact weather systems more faithfully than either alternative, and single-observation experiments yielded flow-dependent, dynamically coherent increments. These gains carried directly into forecasts, where PlaSTiC 4D-Var sustained lower biases than both established methods at every lead time. Differentiable programming thus facilitates the automatic generation of adjoint models, making 4D-Var easier to develop and maintain.}
+}
+
 @article{duFillingSatelliteMicrowave2026,
   author = {Du, Han and Pan, Baoxiang and Ping, Fan and Xu, Jin and Nai, Congyi and Sun, Sencan and Chao, Jie and Wang, Jingnan and Yang, Shangshang and Chen, Xi and Li, Jingyuan and Mao, Jiahua and Yin, Lei and Li, Yupeng and Xiao, Ziniu},
   title = {Filling Satellite Microwave Observation Gaps via Generative Synthesis},
