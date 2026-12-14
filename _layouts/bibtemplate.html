@@ -7,6 +7,11 @@
     | replace: 'Sun, Sencan', '<strong>Sun, Sencan</strong>'
   %}
   {% capture bold_title %}<strong>{{ entry.title }}</strong>{% endcapture %}
+  {% if entry.type == 'unpublished' and entry.archiveprefix == 'arXiv' %}
+    {% capture italic_title %}<i>{{ entry.title }}</i>{% endcapture %}
+    {% capture preprint_source %}<i><strong>{{ entry.note }}</strong></i>{% endcapture %}
+    {% assign highlighted_reference = highlighted_reference | replace: italic_title, entry.title | replace: entry.note, preprint_source %}
+  {% endif %}
   {% assign highlighted_reference = highlighted_reference | replace: entry.title, bold_title %}
   {% if entry.journal %}
     {% capture bold_journal %}<strong>{{ entry.journal }}</strong>{% endcapture %}
